@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "name": "Het Park",
+    "latitude": 51.90593,
+    "longitude": 4.46947
+  },
+  {
+    "id": 2,
+    "name": "Kralingse Bos",
+    "latitude": 51.93003,
+    "longitude": 4.53002
+  },
+  {
+    "id": 3,
+    "name": "Vroesenpark",
+    "latitude": 51.93090,
+    "longitude": 4.46060
+  },
+  {
+    "id": 4,
+    "name": "Zuiderpark",
+    "latitude": 51.87472,
+    "longitude": 4.49833
+  },
+  {
+    "id": 5,
+    "name": "Museumpark",
+    "latitude": 51.91429,
+    "longitude": 4.47258
+  },
+  {
+    "id": 6,
+    "name": "Euromastpark",
+    "latitude": 51.90500,
+    "longitude": 4.46900
+  },
+  {
+    "id": 7,
+    "name": "Park Rozenburg",
+    "latitude": 51.91052,
+    "longitude": 4.48897
+  },
+  {
+    "id": 8,
+    "name": "Eiland van Brienenoord",
+    "latitude": 51.90060,
+    "longitude": 4.54180
+  },
+  {
+    "id": 9,
+    "name": "Prinses Beatrixpark",
+    "latitude": 51.94380,
+    "longitude": 4.42630
+  },
+  {
+    "id": 10,
+    "name": "Het Lage Bergse Bos",
+    "latitude": 51.97106,
+    "longitude": 4.53806
+  }
+]
